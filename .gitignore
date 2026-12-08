@@ -1,0 +1,4 @@
+# Secrets locaux (clé PRIM pour vercel dev)
+.env*.local
+.vercel
+node_modules

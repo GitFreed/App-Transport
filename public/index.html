@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24273a">
+  <title>Rate pas ton train !</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1><img src="/icon.svg" alt="" class="logo"> Rate pas ton train !</h1>
+    <button id="refresh" aria-label="Rafraîchir">↻</button>
+  </header>
+  <p class="motto" id="motto"></p>
+  <section id="alerts" aria-live="polite"></section>
+  <main id="trips"><p class="muted">Chargement…</p></main>
+  <img src="/vitrail.svg" class="vitrail" alt="Vitrail : train de banlieue, In Trainum Veritas" width="300" height="420" loading="lazy">
+  <footer><small id="updated"></small> · Données Île-de-France Mobilités (PRIM)</footer>
+</body>
+</html>

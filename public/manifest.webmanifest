@@ -1,0 +1,12 @@
+{
+  "name": "Rate pas ton train !",
+  "short_name": "Rate pas ton train",
+  "description": "Prochains passages et info trafic en temps réel (Île-de-France)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#24273a",
+  "theme_color": "#24273a",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

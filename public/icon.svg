@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#24273a"/>
+  <!-- Face avant d'un train, générique (Catppuccin Macchiato) -->
+  <rect x="146" y="96" width="220" height="270" rx="48" fill="#8aadf4"/>
+  <rect x="176" y="136" width="160" height="96" rx="16" fill="#1e2030"/>
+  <circle cx="196" cy="300" r="20" fill="#eed49f"/>
+  <circle cx="316" cy="300" r="20" fill="#eed49f"/>
+  <path d="M196 366 L156 426 M316 366 L356 426" stroke="#c6a0f6" stroke-width="22" stroke-linecap="round"/>
+</svg>
